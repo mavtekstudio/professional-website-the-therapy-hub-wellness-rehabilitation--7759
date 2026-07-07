@@ -1,0 +1,15 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#F8FAFC"/>
+  <circle cx="164" cy="120" r="220" fill="#BAE6FD" opacity="0.7"/>
+  <circle cx="1050" cy="530" r="280" fill="#67E8F9" opacity="0.28"/>
+  <rect x="88" y="78" width="1024" height="474" rx="42" fill="white" stroke="#E2E8F0" stroke-width="2"/>
+  <circle cx="878" cy="315" r="116" fill="#0F172A"/>
+  <circle cx="878" cy="315" r="86" fill="#0E7490"/>
+  <circle cx="878" cy="315" r="54" fill="#67E8F9"/>
+  <text x="170" y="238" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="800">Chhavi Jagotta</text>
+  <text x="174" y="306" fill="#0E7490" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="700">Counselling Psychologist</text>
+  <text x="174" y="380" fill="#475569" font-family="Inter, Arial, sans-serif" font-size="30">Online therapy for anxiety, relationships,</text>
+  <text x="174" y="422" fill="#475569" font-family="Inter, Arial, sans-serif" font-size="30">self-worth, and life transitions.</text>
+  <rect x="174" y="462" width="250" height="54" rx="27" fill="#0F172A"/>
+  <text x="205" y="497" fill="#ECFEFF" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="700">Book a Consultation</text>
+</svg>
